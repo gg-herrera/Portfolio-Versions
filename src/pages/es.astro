@@ -51,17 +51,22 @@ const projCards = [
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Portafolio Gaby</title>
     </head>
-    <body>
+    <body class="overflow-x-hidden">
         <main>
-            <h1 class="text-8xl text-center" id="title"></h1>
-            <h2 class="text-4xl text-center">Soy Gaby!</h2>
+            <h1 class="text-5xl md:text-8xl text-center" id="title"></h1>
+            <h2 class="text-3xl md:text-4xl text-center">Soy Gaby!</h2>
             <img
                 src="/GLaptop.webp"
                 class="object-cover w-64 h-64 block m-auto mt-10 rounded-full"
                 alt="Gaby Laptop"
             />
-            <h1 class="text-4xl text-center mt-50" id="bio">Biografía</h1>
-            <div class="max-w-3xl mx-auto text-justify">
+            <h1
+                class="text-3xl md:text-4xl text-center mt-20 md:mt-50"
+                id="bio"
+            >
+                Biografía
+            </h1>
+            <div class="max-w-3xl mx-auto text-justify px-4 md:px-0">
                 <p class="mt-10" id="bioTxt">
                     Hola! Mi nombre es Gaby y soy una desarrolladora de software
                     de
@@ -85,8 +90,12 @@ const projCards = [
             <h2 class="text-4xl text-center mt-50">Habilidades</h2>
             <div class="relative left-30" id="skills">
                 <div class="grid grid-cols-1">
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[70vw] h-full inline-flex bg-[#73E68C]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[70vw] h-full inline-flex bg-[#73E68C] md:w-screen"
+                        >
                             <Icon name="python" size={64} />
                         </div>
                         <h1
@@ -95,8 +104,12 @@ const projCards = [
                             Avanzado
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[67vw] h-full inline-flex bg-[#73E6B3]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[67vw] h-full inline-flex bg-[#73E6B3] md:w-screen"
+                        >
                             <Icon name="tailwindcss" size={64} />
                         </div>
                         <h1
@@ -105,8 +118,12 @@ const projCards = [
                             Avanzado
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[60vw] h-full inline-flex bg-[#63E5C5]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[60vw] h-full inline-flex bg-[#63E5C5] md:w-screen"
+                        >
                             <Icon name="nodejs" size={64} />
                         </div>
                         <h1
@@ -115,8 +132,12 @@ const projCards = [
                             casi Avanzado
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[56vw] h-full inline-flex bg-[#73E6DA]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[56vw] h-full inline-flex bg-[#73E6DA] md:w-screen"
+                        >
                             <Icon name="pyfile" size={64} />
                         </div>
                         <h1
@@ -125,8 +146,12 @@ const projCards = [
                             casi Avanzado
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[54vw] h-full inline-flex bg-[#73CCE6]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[54vw] h-full inline-flex bg-[#73CCE6] md:w-screen"
+                        >
                             <Icon name="linux" size={64} />
                         </div>
                         <h1
@@ -135,8 +160,12 @@ const projCards = [
                             casi Avanzado
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[50vw] h-full inline-flex bg-[#73A8E6]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[50vw] h-full inline-flex bg-[#73A8E6] md:w-screen"
+                        >
                             <Icon name="cibersecurity" size={64} />
                         </div>
                         <h1
@@ -145,8 +174,12 @@ const projCards = [
                             Intermedio
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[47vw] h-full inline-flex bg-[#738AE6]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[47vw] h-full inline-flex bg-[#738AE6] md:w-screen"
+                        >
                             <div class="flex gap-2">
                                 <Icon name="html" size={64} />
                                 <Icon name="css" size={64} />
@@ -158,8 +191,12 @@ const projCards = [
                             Intermedio
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[45vw] h-full inline-flex bg-[#8173E6]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[45vw] h-full inline-flex bg-[#8173E6] md:w-screen"
+                        >
                             <div class="flex gap-2">
                                 <Icon name="git" size={64} />
                                 <Icon name="github" size={64} />
@@ -171,8 +208,12 @@ const projCards = [
                             Intermedio
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[44vw] h-full inline-flex bg-[#A673E6]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[44vw] h-full inline-flex bg-[#A673E6] md:w-screen"
+                        >
                             <Icon name="astro" size={64} />
                         </div>
                         <h1
@@ -181,8 +222,12 @@ const projCards = [
                             Intermedio
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[42vw] h-full inline-flex bg-[#876491]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[42vw] h-full inline-flex bg-[#876491] md:w-screen"
+                        >
                             <Icon name="windows" size={64} />
                         </div>
                         <h1
@@ -191,8 +236,12 @@ const projCards = [
                             Regular
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[42vw] h-full inline-flex bg-[#B975E6]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[42vw] h-full inline-flex bg-[#B975E6] md:w-screen"
+                        >
                             <Icon name="react" size={64} />
                         </div>
                         <h1
@@ -201,8 +250,12 @@ const projCards = [
                             Regular
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[40vw] h-full inline-flex bg-[#C573E6]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[40vw] h-full inline-flex bg-[#C573E6] md:w-screen"
+                        >
                             <Icon name="electronjs" size={64} />
                         </div>
                         <h1
@@ -211,8 +264,12 @@ const projCards = [
                             Regular
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[35vw] h-full inline-flex bg-[#DD75E6]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="w-[35vw] h-full inline-flex bg-[#DD75E6] md:w-screen"
+                        >
                             <Icon name="mdi:database" size={64} />
                         </div>
                         <h1
@@ -221,8 +278,12 @@ const projCards = [
                             Basico
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[30vw] h-full inline-flex bg-[#E675B1]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="md:w-screen w-[30vw] h-full inline-flex bg-[#E675B1]"
+                        >
                             <Icon name="c++" size={64} />
                         </div>
                         <h1
@@ -231,8 +292,12 @@ const projCards = [
                             Basico
                         </h1>
                     </div>
-                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
-                        <div class="w-[27vw] h-full inline-flex bg-[#E6647E]">
+                    <div
+                        class="bar rounded-l-lg bg-slate-800 h-full inline-flex"
+                    >
+                        <div
+                            class="md:w-screen w-[27vw] h-full inline-flex bg-[#E6647E]"
+                        >
                             <Icon name="rust" size={64} />
                         </div>
                         <h1
@@ -243,12 +308,20 @@ const projCards = [
                     </div>
                 </div>
             </div>
-            <h1 class="text-4xl text-center mt-50" id="projects">Proyectos</h1>
-            <div id="projectsPt2" class="w-screen grid grid-cols-4 mt-10">
+            <h1
+                class="text-3xl md:text-4xl text-center mt-20 md:mt-50 md:mb-30"
+                id="projects"
+            >
+                Proyectos
+            </h1>
+            <div
+                id="projectsPt2"
+                class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mt-10 px-4 md:px-0 gap-6 justify-items-center mb-30"
+            >
                 <!-- From Uiverse.io by Yaya12085 -->
                 {
                     projCards.map((project) => (
-                        <div class="relative flex w-80 flex-col rounded-xl bg-white bg-clip-border text-gray-700 shadow-md mt-10">
+                        <div class="relative flex w-full max-w-sm flex-col rounded-xl bg-white bg-clip-border text-gray-700 shadow-md mt-10">
                             <img
                                 src={project.img}
                                 class="w-full h-full object-contain"
@@ -282,7 +355,7 @@ const projCards = [
             <div>
                 <!-- From Uiverse.io by mobinkakei -->
                 <div
-                    class="relative grid grid-cols-1 h-192 w-108 border-4 border-black rounded-2xl bg-gray-50"
+                    class="relative grid grid-cols-1 h-192 w-108 border-4 border-black rounded-2xl bg-gray-50 md:mt-30"
                     style="box-shadow: 5px 5px 2.5px 6px gray; position: relative; left: 50%; transform: translateX(-50%); overflow-y: auto; scroll-behavior: smooth; overflow-x: hidden"
                 >
                     <span
@@ -325,307 +398,270 @@ const projCards = [
                     />
                     <h2 class="text-2xl text-center text-black my-0">Astro</h2>
                 </div>
-            </div>
-            <h1 class="text-4xl text-center mt-50 mb-20" id="contact">
-                Contactos
-            </h1>
-            <div class="flex justify-center mx-auto">
-                <a target="_blank" href="mailto:tg.garciaherrera@gmail.com">
-                    <Icon name="mdi:email" size={64} />
-                </a>
-                <a target="_blank" href="https://github.com/gg-herrera">
-                    <Icon name="mdi:github" size={64} />
-                </a>
-                <button id="linkedinPopup">
-                    <Icon name="mdi:linkedin" size={64} />
-                </button>
-                <a target="_blank" href="https://wa.me/56975457195">
-                    <Icon name="mdi:whatsapp" size={64} />
-                </a>
-                <a
-                    target="_blank"
-                    href="https://instagram.com/magata_innovations"
+                <h1 class="text-4xl text-center mt-50 mb-20" id="contact">
+                    Contactos
+                </h1>
+                <div class="flex justify-center mx-auto">
+                    <a target="_blank" href="mailto:tg.garciaherrera@gmail.com">
+                        <Icon name="mdi:email" size={64} />
+                    </a>
+                    <a target="_blank" href="https://github.com/gg-herrera">
+                        <Icon name="mdi:github" size={64} />
+                    </a>
+                    <button id="linkedinPopup" class="cursor-wait">
+                        <Icon name="mdi:linkedin" size={64} />
+                    </button>
+                    <a target="_blank" href="https://wa.me/56975457195">
+                        <Icon name="mdi:whatsapp" size={64} />
+                    </a>
+                    <a
+                        target="_blank"
+                        href="https://instagram.com/magata_innovations"
+                    >
+                        <Icon name="mdi:instagram" size={64} />
+                    </a>
+                </div>
+                <h1
+                    id="linkedinPopupText"
+                    class="text-2xl text-center mb-20 text-red-300"
                 >
-                    <Icon name="mdi:instagram" size={64} />
-                </a>
+                </h1>
             </div>
-            <h1
-                id="linkedinPopupText"
-                class="text-2xl text-center mb-20 text-red-300"
-            >
-            </h1>
-        </main>
-        <style>
-            @font-face {
-                font-family: "Milker";
-                src: url("/fonts/milker/Milker.otf");
-            }
-            body {
-                font-family: "Milker";
-            }
-            #title {
-                animation-name: shoutingLight;
-                animation-duration: 1.5s;
-                animation-iteration-count: infinite;
-            }
-            @keyframes shoutingLight {
-                0% {
-                    color: #fff;
+            <style>
+                @font-face {
+                    font-family: "Milker";
+                    src: url("/fonts/milker/Milker.otf");
                 }
-                50% {
-                    color: gray;
+                @font-face {
+                    font-family: "Kugile";
+                    src: url("/fonts/kugile/Kugile_Demo.ttf");
                 }
-                100% {
-                    color: #fff;
+                @font-face {
+                    font-family: "OrangeAvenue";
+                    src: url("/fonts/orange-avenue/OrangeAvenueDEMO-Regular.otf");
                 }
-            }
-            #skills {
-                width: 80vw;
-            }
-            @font-face {
-                font-family: "OrangeAvenue";
-                src: url("/fonts/orange-avenue/OrangeAvenueDEMO-Regular.otf");
-            }
-            #bioTxt {
-                font-family: "OrangeAvenue";
-                font-size: 1.5rem;
-                font-weight: bold;
-            }
-            button {
-                cursor: pointer;
-            }
-            /* From Uiverse.io by EmmaxPlay */
-            .card {
-                width: 32em;
-                height: 25.4em;
-                margin: 0 auto;
-                background-color: #707070;
-                border-radius: 8px;
-                z-index: 1;
-            }
-
-            .tools {
-                display: flex;
-                align-items: center;
-                padding: 9px;
-            }
-
-            .circle {
-                padding: 0 4px;
-            }
-
-            .box {
-                display: inline-block;
-                align-items: center;
-                width: 10px;
-                height: 10px;
-                padding: 1px;
-                border-radius: 50%;
-            }
-
-            .red {
-                background-color: #ff605c;
-            }
-
-            .yellow {
-                background-color: #ffbd44;
-            }
-
-            .green {
-                background-color: #00ca4e;
-            }
-            .card__content {
-                padding: 1em;
-            }
-            @media (max-width: 768px) {
-                h1 {
-                    font-size: 2rem;
-                }
-                #skills {
-                    left: 0;
-                    width: 100%;
-                }
-                #skills .bar {
-                    width: 100vw !important;
-                    display: flex;
-                }
-                #skills .bar > div {
-                    width: 100vw !important;
-                }
-                #skills .bar h1 {
-                    position: absolute;
-                    right: 10px;
-                    font-size: 1rem;
-                }
-                #contact {
-                    margin-top: 50vh;
+                body {
+                    font-family: "Milker";
                 }
                 #title {
-                    font-size: 3rem;
-                    text-align: center;
+                    animation-name: shoutingLight;
+                    animation-duration: 1.5s;
+                    animation-iteration-count: infinite;
                 }
-            }
-        </style>
-        <script>
-            const projImgs = [
-                "/DIFM.webp",
-                "/viss.webp",
-                "/Magata2.webp",
-                "/GLaptop.webp",
-                "/GolfSort.webp",
-            ];
-            const projTitles = [
-                "D.I.F.M",
-                "Vota Informa",
-                "Magata Innovations",
-                "Portfolio",
-                "Golf Sort",
-            ];
-            const projLinks = [
-                "https://github.com/gg-herrera/Do-It-For-Me",
-                "https://votainforma.vercel.app",
-                "https://instagram.com/magata_innovations",
-                "/es",
-                "https://github.com/gg-herrera/GolfSort",
-            ];
-            const title = "Hola.Mundo;";
-            const titleArray = title.split("");
-            const sleep = (ms: number) =>
-                new Promise((resolve) => setTimeout(resolve, ms));
+                @keyframes shoutingLight {
+                    0% {
+                        color: #fff;
+                    }
+                    50% {
+                        color: gray;
+                    }
+                    100% {
+                        color: #fff;
+                    }
+                }
+                #skills {
+                    width: 80vw;
+                }
+                #bioTxt {
+                    font-family: "OrangeAvenue";
+                    font-size: 1.5rem;
+                    font-weight: bold;
+                }
+                /* Responsive */
+                @media (max-width: 768px) {
+                    h1 {
+                        font-size: 2rem;
+                    }
+                    #skills {
+                        left: 0;
+                        width: 100vw;
+                    }
+                    #skills .bar {
+                        width: 100vw !important;
+                        display: flex;
+                    }
+                    #skills .bar > div {
+                        width: 100vw !important;
+                    }
+                    #skills h1 {
+                        display: none;
+                    }
+                    #contact {
+                        margin-top: 50vh;
+                    }
+                    #title {
+                        font-size: 2rem;
+                        text-align: center;
+                    }
+                    #preferred div {
+                        max-width: 20rem !important;
+                    }
+                }
+            </style>
+            <script>
+                const projImgs = [
+                    "/DIFM.webp",
+                    "/viss.webp",
+                    "/Magata2.webp",
+                    "/GLaptop.webp",
+                    "/GolfSort.webp",
+                ];
+                const projTitles = [
+                    "D.I.F.M",
+                    "Vota Informa",
+                    "Magata Innovations",
+                    "Portfolio",
+                    "Golf Sort",
+                ];
+                const projLinks = [
+                    "https://github.com/gg-herrera/Do-It-For-Me",
+                    "https://votainforma.vercel.app",
+                    "https://instagram.com/magata_innovations",
+                    "/es",
+                    "https://github.com/gg-herrera/GolfSort",
+                ];
+                const title = "Hola.Mundo;";
+                const titleArray = title.split("");
+                const sleep = (ms: number) =>
+                    new Promise((resolve) => setTimeout(resolve, ms));
 
-            async function animateTitle(titleArray: string[]) {
-                for (let item of titleArray) {
-                    await sleep(100);
-                    const title = document.getElementById("title");
-                    title?.append(item);
+                async function animateTitle(titleArray: string[]) {
+                    for (let item of titleArray) {
+                        await sleep(100);
+                        const title = document.getElementById("title");
+                        title?.append(item);
+                    }
                 }
-            }
-            animateTitle(titleArray);
+                animateTitle(titleArray);
 
-            const projImg = document.getElementById(
-                "projImg",
-            ) as HTMLImageElement;
-            const projLink = document.getElementById(
-                "projLink",
-            ) as HTMLAnchorElement;
-            const leftBtn = document.getElementById("leftProj");
-            const rightBtn = document.getElementById("rightProj");
-            let idx = 0;
-            let imgTitle = document.getElementById("imgTitle");
-            let isAnimating = false;
-            const linkedinBtn = document.getElementById("linkedinPopup");
-            const linkedinPopupText =
-                document.getElementById("linkedinPopupText");
-            typeText(projTitles[0], imgTitle);
+                const projImg = document.getElementById(
+                    "projImg",
+                ) as HTMLImageElement;
+                const projLink = document.getElementById(
+                    "projLink",
+                ) as HTMLAnchorElement;
+                const leftBtn = document.getElementById("leftProj");
+                const rightBtn = document.getElementById("rightProj");
+                let idx = 0;
+                let imgTitle = document.getElementById("imgTitle");
+                let isAnimating = false;
+                const linkedinBtn = document.getElementById("linkedinPopup");
+                const linkedinPopupText =
+                    document.getElementById("linkedinPopupText");
+                typeText(projTitles[0], imgTitle);
 
-            leftBtn?.addEventListener("click", async () => {
-                if (isAnimating) {
-                    return;
-                }
-                isAnimating = true;
+                leftBtn?.addEventListener("click", async () => {
+                    if (isAnimating) {
+                        return;
+                    }
+                    isAnimating = true;
 
-                if (rightBtn) {
-                    rightBtn.style.color = "#E6647E";
-                    rightBtn.style.cursor = "Wait";
-                }
-                if (leftBtn) {
-                    leftBtn.style.color = "#E6647E";
-                    leftBtn.style.cursor = "Wait";
+                    if (rightBtn) {
+                        rightBtn.style.color = "#E6647E";
+                        rightBtn.style.cursor = "Wait";
+                    }
+                    if (leftBtn) {
+                        leftBtn.style.color = "#E6647E";
+                        leftBtn.style.cursor = "Wait";
+                    }
+
+                    // Fade out
+                    projImg.classList.add("opacity-0");
+                    await sleep(300); // Wait for transition
+
+                    if (imgTitle) {
+                        imgTitle.innerHTML = "";
+                    }
+                    if (idx === 0) {
+                        idx = 4;
+                    } else {
+                        idx--;
+                    }
+                    projImg.src = projImgs[idx];
+                    projLink.href = projLinks[idx];
+
+                    // Fade in
+                    projImg.classList.remove("opacity-0");
+
+                    await typeText(projTitles[idx], imgTitle);
+                    isAnimating = false;
+                    if (rightBtn) {
+                        rightBtn.style.color = "white";
+                        rightBtn.style.cursor = "pointer";
+                    }
+                    if (leftBtn) {
+                        leftBtn.style.color = "white";
+                        leftBtn.style.cursor = "pointer";
+                    }
+                });
+                rightBtn?.addEventListener("click", async () => {
+                    if (isAnimating) {
+                        return;
+                    }
+                    isAnimating = true;
+
+                    if (rightBtn) {
+                        rightBtn.style.color = "#E6647E";
+                    }
+                    if (leftBtn) {
+                        leftBtn.style.color = "#E6647E";
+                    }
+
+                    // Fade out
+                    projImg.classList.add("opacity-0");
+                    await sleep(300); // Wait for transition
+
+                    if (idx === 4) {
+                        idx = 0;
+                    } else {
+                        idx++;
+                    }
+                    projImg.src = projImgs[idx];
+                    projLink.href = projLinks[idx];
+                    if (imgTitle) {
+                        imgTitle.innerHTML = "";
+                    }
+
+                    // Fade in
+                    projImg.classList.remove("opacity-0");
+
+                    await typeText(projTitles[idx], imgTitle);
+                    isAnimating = false;
+                    if (rightBtn) {
+                        rightBtn.style.color = "white";
+                    }
+                    if (leftBtn) {
+                        leftBtn.style.color = "white";
+                    }
+                });
+
+                async function typeText(
+                    text: string,
+                    element: HTMLElement | null,
+                ) {
+                    const typer = text.split("");
+                    for (let item of typer) {
+                        await sleep(50);
+                        element?.append(item);
+                    }
                 }
 
-                // Fade out
-                projImg.classList.add("opacity-0");
-                await sleep(300); // Wait for transition
-
-                if (imgTitle) {
-                    imgTitle.innerHTML = "";
-                }
-                if (idx === 0) {
-                    idx = 4;
-                } else {
-                    idx--;
-                }
-                projImg.src = projImgs[idx];
-                projLink.href = projLinks[idx];
-
-                // Fade in
-                projImg.classList.remove("opacity-0");
-
-                await typeText(projTitles[idx], imgTitle);
-                isAnimating = false;
-                if (rightBtn) {
-                    rightBtn.style.color = "white";
-                    rightBtn.style.cursor = "pointer";
-                }
-                if (leftBtn) {
-                    leftBtn.style.color = "white";
-                    leftBtn.style.cursor = "pointer";
-                }
-            });
-            rightBtn?.addEventListener("click", async () => {
-                if (isAnimating) {
-                    return;
-                }
-                isAnimating = true;
-
-                if (rightBtn) {
-                    rightBtn.style.color = "#E6647E";
-                }
-                if (leftBtn) {
-                    leftBtn.style.color = "#E6647E";
-                }
-
-                // Fade out
-                projImg.classList.add("opacity-0");
-                await sleep(300); // Wait for transition
-
-                if (idx === 4) {
-                    idx = 0;
-                } else {
-                    idx++;
-                }
-                projImg.src = projImgs[idx];
-                projLink.href = projLinks[idx];
-                if (imgTitle) {
-                    imgTitle.innerHTML = "";
-                }
-
-                // Fade in
-                projImg.classList.remove("opacity-0");
-
-                await typeText(projTitles[idx], imgTitle);
-                isAnimating = false;
-                if (rightBtn) {
-                    rightBtn.style.color = "white";
-                }
-                if (leftBtn) {
-                    leftBtn.style.color = "white";
-                }
-            });
-
-            async function typeText(text: string, element: HTMLElement | null) {
-                const typer = text.split("");
-                for (let item of typer) {
-                    await sleep(50);
-                    element?.append(item);
-                }
-            }
-
-            linkedinBtn?.addEventListener("click", async () => {
-                if (isAnimating) {
-                    return;
-                }
-                isAnimating = true;
-                if (linkedinPopupText) {
-                    linkedinPopupText.innerHTML = "";
-                }
-                for (let i of "PRONTO".split("")) {
-                    linkedinPopupText?.append(i);
-                    await sleep(250);
-                }
-                isAnimating = false;
-            });
-        </script>
-        <ESFooter />
+                linkedinBtn?.addEventListener("click", async () => {
+                    if (isAnimating) {
+                        return;
+                    }
+                    isAnimating = true;
+                    if (linkedinPopupText) {
+                        linkedinPopupText.innerHTML = "";
+                    }
+                    for (let i of "PRONTO".split("")) {
+                        linkedinPopupText?.append(i);
+                        await sleep(500);
+                    }
+                    isAnimating = false;
+                });
+            </script>
+            <ESFooter />
+        </main>
     </body>
 </html>

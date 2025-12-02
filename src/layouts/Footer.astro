@@ -1,0 +1,33 @@
+---
+import "../styles/global.css";
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+	</head>
+	<body class="bg-slate-900 text-slate-100 antialiased">
+		<div class="max-w-3xl mx-auto px-6 py-12">
+			<footer
+				class="mt-20 pt-8 border-t border-slate-800 text-center text-slate-500 text-sm"
+			>
+				<p>
+					&copy; {new Date().getFullYear()} Gaby Portfolio. All rights
+					reserved.
+				</p>
+			</footer>
+		</div>
+	</body>
+	<style is:global>
+		header {
+			font-family:
+				system-ui,
+				-apple-system,
+				sans-serif;
+		}
+	</style>
+</html>

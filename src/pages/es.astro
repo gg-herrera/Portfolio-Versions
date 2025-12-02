@@ -1,0 +1,603 @@
+---
+import ESHeader from "../layouts/ESHeader.astro";
+import ESFooter from "../layouts/ESFooter.astro";
+import { Icon } from "astro-icon/components";
+import Cube from "../icons/cube.svg";
+const imgHref = "https://github.com/gg-herrera/Do-It-For-Me";
+const projImg = "/DIFM.webp";
+
+const projCards = [
+    {
+        name: "Do It For Me",
+        description:
+            "Do It For Me es una herramienta tipo API Rest que permite a los usuarios realizar instalaciones de software en su computadora Windows de manera rapida segura y eficiente.",
+        href: "https://github.com/gg-herrera/Do-It-For-Me",
+        img: "/DIFM.webp",
+    },
+    {
+        name: "Vota Informa",
+        description:
+            "Vota Informa es una pagina web especificamente hecha para hacer saber a los residentes de Chile sobre los votos de la segunda vuelta presidencial de 2025.",
+        href: "https://votainforma.vercel.app",
+        img: "/viss.webp",
+    },
+    {
+        name: "Magata Innovations",
+        description:
+            "Magata Innovations es el nombre de la empresa que he creado para poder presentar de manera formal y profesional mis herramientas de software.",
+        href: "https://instagram.com/magata_innovations",
+        img: "/Magata2.webp",
+    },
+    {
+        name: "Portafolio (El cual se aprecia en esta página)",
+        description: "Portafolio creado con Astro, TypeScript y TailwindCSS.",
+        href: "/es",
+        img: "/GLaptop.webp",
+    },
+    {
+        name: "Golf Sort",
+        description:
+            "Golf Sort es una herramienta totalmente nueva y original que permite a los usuarios ordenar sus archivos de manera rapida y eficiente. Es el algoritmo de ordenamiento de Gaby.",
+        href: "https://github.com/gg-herrera/GolfSort",
+        img: "/GolfSort.webp",
+    },
+];
+---
+
+<ESHeader />
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Portafolio Gaby</title>
+    </head>
+    <body>
+        <main>
+            <h1 class="text-8xl text-center" id="title"></h1>
+            <h2 class="text-4xl text-center">Soy Gaby!</h2>
+            <img
+                src="/GLaptop.webp"
+                class="object-cover w-64 h-64 block m-auto mt-10 rounded-full"
+                alt="Gaby Laptop"
+            />
+            <h1 class="text-4xl text-center mt-50" id="bio">Biografía</h1>
+            <div class="max-w-3xl mx-auto text-justify">
+                <p class="mt-10" id="bioTxt">
+                    Hola! Mi nombre es Gaby y soy una desarrolladora de software
+                    de
+                    <a
+                        href="https://es.wikipedia.org/wiki/Chile"
+                        target="_blank"
+                        class="text-indigo-400 hover:text-white transition-colors"
+                        >Chile</a
+                    >. Me encanta crear y aprender cosas nuevas. Mis objetivos
+                    es crear tecnologías nuevas entorno a todo lo que es
+                    Software aunque no me cierro a el Hardware. He trabajado en
+                    varios proyectos y he aprendido mucho de ellos. Y más
+                    especifico he desarrollado teconologias digitales de
+                    escritorio, web, APIs e inclusive he usado herramientas (De
+                    Linux) de uso intermedio como: SQLMap, Nmap, Hydra,
+                    Metasploit, etc. En conclusión, soy una persona que para el
+                    tiempo que llevo aprendiendo he logrado avanzar mucho en un
+                    campo que me apasiona.
+                </p>
+            </div>
+            <h2 class="text-4xl text-center mt-50">Habilidades</h2>
+            <div class="relative left-30" id="skills">
+                <div class="grid grid-cols-1">
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[70vw] h-full inline-flex bg-[#73E68C]">
+                            <Icon name="python" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-right relative right-40 top-[25%]"
+                        >
+                            Avanzado
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[67vw] h-full inline-flex bg-[#73E6B3]">
+                            <Icon name="tailwindcss" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-right relative right-40 top-[25%]"
+                        >
+                            Avanzado
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[60vw] h-full inline-flex bg-[#63E5C5]">
+                            <Icon name="nodejs" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-center relative right-70 top-[25%]"
+                        >
+                            casi Avanzado
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[56vw] h-full inline-flex bg-[#73E6DA]">
+                            <Icon name="pyfile" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-center relative right-70 top-[25%]"
+                        >
+                            casi Avanzado
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[54vw] h-full inline-flex bg-[#73CCE6]">
+                            <Icon name="linux" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-center relative right-70 top-[25%]"
+                        >
+                            casi Avanzado
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[50vw] h-full inline-flex bg-[#73A8E6]">
+                            <Icon name="cibersecurity" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-center relative right-50 top-[25%]"
+                        >
+                            Intermedio
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[47vw] h-full inline-flex bg-[#738AE6]">
+                            <div class="flex gap-2">
+                                <Icon name="html" size={64} />
+                                <Icon name="css" size={64} />
+                            </div>
+                        </div>
+                        <h1
+                            class="text-2xl text-center relative right-50 top-[25%]"
+                        >
+                            Intermedio
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[45vw] h-full inline-flex bg-[#8173E6]">
+                            <div class="flex gap-2">
+                                <Icon name="git" size={64} />
+                                <Icon name="github" size={64} />
+                            </div>
+                        </div>
+                        <h1
+                            class="text-2xl text-center relative right-50 top-[25%]"
+                        >
+                            Intermedio
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[44vw] h-full inline-flex bg-[#A673E6]">
+                            <Icon name="astro" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-center relative right-50 top-[25%]"
+                        >
+                            Intermedio
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[42vw] h-full inline-flex bg-[#876491]">
+                            <Icon name="windows" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-right relative right-40 top-[25%]"
+                        >
+                            Regular
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[42vw] h-full inline-flex bg-[#B975E6]">
+                            <Icon name="react" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-center relative right-40 top-[25%]"
+                        >
+                            Regular
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[40vw] h-full inline-flex bg-[#C573E6]">
+                            <Icon name="electronjs" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-center relative right-40 top-[25%]"
+                        >
+                            Regular
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[35vw] h-full inline-flex bg-[#DD75E6]">
+                            <Icon name="mdi:database" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-center relative right-40 top-[25%]"
+                        >
+                            Basico
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[30vw] h-full inline-flex bg-[#E675B1]">
+                            <Icon name="c++" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-center relative right-40 top-[25%]"
+                        >
+                            Basico
+                        </h1>
+                    </div>
+                    <div class="rounded-l-lg bg-slate-800 h-full inline-flex">
+                        <div class="w-[27vw] h-full inline-flex bg-[#E6647E]">
+                            <Icon name="rust" size={64} />
+                        </div>
+                        <h1
+                            class="text-2xl text-center relative right-40 top-[25%]"
+                        >
+                            Basico
+                        </h1>
+                    </div>
+                </div>
+            </div>
+            <h1 class="text-4xl text-center mt-50" id="projects">Proyectos</h1>
+            <div id="projectsPt2" class="w-screen grid grid-cols-4 mt-10">
+                <!-- From Uiverse.io by Yaya12085 -->
+                {
+                    projCards.map((project) => (
+                        <div class="relative flex w-80 flex-col rounded-xl bg-white bg-clip-border text-gray-700 shadow-md mt-10">
+                            <img
+                                src={project.img}
+                                class="w-full h-full object-contain"
+                            />
+                            <div class="p-6">
+                                <h5 class="mb-2 block font-sans text-xl font-semibold leading-snug tracking-normal text-blue-gray-900 antialiased">
+                                    {project.name}
+                                </h5>
+                                <p class="block font-sans text-base font-light leading-relaxed text-inherit antialiased">
+                                    {project.description}
+                                </p>
+                            </div>
+                            <div class="p-6 pt-0">
+                                <a href={project.href} target="_blank">
+                                    <button
+                                        data-ripple-light="true"
+                                        type="button"
+                                        class="select-none rounded-lg bg-blue-500 py-3 px-6 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-md shadow-blue-500/20 transition-all hover:shadow-lg hover:shadow-blue-500/40 focus:opacity-[0.85] focus:shadow-none active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none cursor-pointer"
+                                    >
+                                        Ver Proyecto
+                                    </button>
+                                </a>
+                            </div>
+                        </div>
+                    ))
+                }
+            </div>
+            <h1 class="text-4xl text-center mt-50 mb-20" id="preferred">
+                Tecnologías Preferidas
+            </h1>
+            <div>
+                <!-- From Uiverse.io by mobinkakei -->
+                <div
+                    class="relative grid grid-cols-1 h-192 w-108 border-4 border-black rounded-2xl bg-gray-50"
+                    style="box-shadow: 5px 5px 2.5px 6px gray; position: relative; left: 50%; transform: translateX(-50%); overflow-y: auto; scroll-behavior: smooth; overflow-x: hidden"
+                >
+                    <span
+                        class="border border-black bg-black w-60 h-6 rounded-br-xl rounded-bl-xl flex justify-center items-center mx-auto"
+                    ></span>
+
+                    <span
+                        class="absolute -right-2 top-14 border-4 border-black h-21 rounded-md"
+                    ></span>
+                    <span
+                        class="absolute -right-2 bottom-36 border-4 border-black h-21 rounded-md"
+                    ></span>
+                    <Icon
+                        name="python"
+                        size={128}
+                        class="text-black mx-auto my-0"
+                    />
+                    <h2 class="text-2xl text-center text-black my-0">Python</h2>
+
+                    <Icon
+                        name="typescript"
+                        size={128}
+                        class="text-black mx-auto my-0"
+                    />
+                    <h2 class="text-2xl text-center text-black my-0">
+                        TypeScript
+                    </h2>
+
+                    <Icon
+                        name="linux"
+                        size={128}
+                        class="text-black mx-auto my-0"
+                    />
+                    <h2 class="text-2xl text-center text-black my-0">Linux</h2>
+
+                    <Icon
+                        name="astro"
+                        size={128}
+                        class="text-black mx-auto my-0"
+                    />
+                    <h2 class="text-2xl text-center text-black my-0">Astro</h2>
+                </div>
+            </div>
+            <h1 class="text-4xl text-center mt-50 mb-20" id="contact">
+                Contactos
+            </h1>
+            <div class="flex justify-center mx-auto">
+                <a target="_blank" href="mailto:tg.garciaherrera@gmail.com">
+                    <Icon name="mdi:email" size={64} />
+                </a>
+                <a target="_blank" href="https://github.com/gg-herrera">
+                    <Icon name="mdi:github" size={64} />
+                </a>
+                <button id="linkedinPopup">
+                    <Icon name="mdi:linkedin" size={64} />
+                </button>
+                <a target="_blank" href="https://wa.me/56975457195">
+                    <Icon name="mdi:whatsapp" size={64} />
+                </a>
+                <a
+                    target="_blank"
+                    href="https://instagram.com/magata_innovations"
+                >
+                    <Icon name="mdi:instagram" size={64} />
+                </a>
+            </div>
+            <h1
+                id="linkedinPopupText"
+                class="text-2xl text-center mb-20 text-red-300"
+            >
+            </h1>
+        </main>
+        <style>
+            @font-face {
+                font-family: "Milker";
+                src: url("/fonts/milker/Milker.otf");
+            }
+            body {
+                font-family: "Milker";
+            }
+            #title {
+                animation-name: shoutingLight;
+                animation-duration: 1.5s;
+                animation-iteration-count: infinite;
+            }
+            @keyframes shoutingLight {
+                0% {
+                    color: #fff;
+                }
+                50% {
+                    color: gray;
+                }
+                100% {
+                    color: #fff;
+                }
+            }
+            #skills {
+                width: 80vw;
+            }
+            @font-face {
+                font-family: "OrangeAvenue";
+                src: url("/fonts/orange-avenue/OrangeAvenueDEMO-Regular.otf");
+            }
+            #bioTxt {
+                font-family: "OrangeAvenue";
+                font-size: 1.5rem;
+                font-weight: bold;
+            }
+            button {
+                cursor: pointer;
+            }
+            /* From Uiverse.io by EmmaxPlay */
+            .card {
+                width: 32em;
+                height: 25.4em;
+                margin: 0 auto;
+                background-color: #707070;
+                border-radius: 8px;
+                z-index: 1;
+            }
+
+            .tools {
+                display: flex;
+                align-items: center;
+                padding: 9px;
+            }
+
+            .circle {
+                padding: 0 4px;
+            }
+
+            .box {
+                display: inline-block;
+                align-items: center;
+                width: 10px;
+                height: 10px;
+                padding: 1px;
+                border-radius: 50%;
+            }
+
+            .red {
+                background-color: #ff605c;
+            }
+
+            .yellow {
+                background-color: #ffbd44;
+            }
+
+            .green {
+                background-color: #00ca4e;
+            }
+            .card__content {
+                padding: 1em;
+            }
+        </style>
+        <script>
+            const projImgs = [
+                "/DIFM.webp",
+                "/viss.webp",
+                "/Magata2.webp",
+                "/GLaptop.webp",
+                "/GolfSort.webp",
+            ];
+            const projTitles = [
+                "D.I.F.M",
+                "Vota Informa",
+                "Magata Innovations",
+                "Portfolio",
+                "Golf Sort",
+            ];
+            const projLinks = [
+                "https://github.com/gg-herrera/Do-It-For-Me",
+                "https://votainforma.vercel.app",
+                "https://instagram.com/magata_innovations",
+                "/es",
+                "https://github.com/gg-herrera/GolfSort",
+            ];
+            const title = "Hola.Mundo;";
+            const titleArray = title.split("");
+            const sleep = (ms: number) =>
+                new Promise((resolve) => setTimeout(resolve, ms));
+
+            async function animateTitle(titleArray: string[]) {
+                for (let item of titleArray) {
+                    await sleep(100);
+                    const title = document.getElementById("title");
+                    title?.append(item);
+                }
+            }
+            animateTitle(titleArray);
+
+            const projImg = document.getElementById(
+                "projImg",
+            ) as HTMLImageElement;
+            const projLink = document.getElementById(
+                "projLink",
+            ) as HTMLAnchorElement;
+            const leftBtn = document.getElementById("leftProj");
+            const rightBtn = document.getElementById("rightProj");
+            let idx = 0;
+            let imgTitle = document.getElementById("imgTitle");
+            let isAnimating = false;
+            const linkedinBtn = document.getElementById("linkedinPopup");
+            const linkedinPopupText =
+                document.getElementById("linkedinPopupText");
+            typeText(projTitles[0], imgTitle);
+
+            leftBtn?.addEventListener("click", async () => {
+                if (isAnimating) {
+                    return;
+                }
+                isAnimating = true;
+
+                if (rightBtn) {
+                    rightBtn.style.color = "#E6647E";
+                    rightBtn.style.cursor = "Wait";
+                }
+                if (leftBtn) {
+                    leftBtn.style.color = "#E6647E";
+                    leftBtn.style.cursor = "Wait";
+                }
+
+                // Fade out
+                projImg.classList.add("opacity-0");
+                await sleep(300); // Wait for transition
+
+                if (imgTitle) {
+                    imgTitle.innerHTML = "";
+                }
+                if (idx === 0) {
+                    idx = 4;
+                } else {
+                    idx--;
+                }
+                projImg.src = projImgs[idx];
+                projLink.href = projLinks[idx];
+
+                // Fade in
+                projImg.classList.remove("opacity-0");
+
+                await typeText(projTitles[idx], imgTitle);
+                isAnimating = false;
+                if (rightBtn) {
+                    rightBtn.style.color = "white";
+                    rightBtn.style.cursor = "pointer";
+                }
+                if (leftBtn) {
+                    leftBtn.style.color = "white";
+                    leftBtn.style.cursor = "pointer";
+                }
+            });
+            rightBtn?.addEventListener("click", async () => {
+                if (isAnimating) {
+                    return;
+                }
+                isAnimating = true;
+
+                if (rightBtn) {
+                    rightBtn.style.color = "#E6647E";
+                }
+                if (leftBtn) {
+                    leftBtn.style.color = "#E6647E";
+                }
+
+                // Fade out
+                projImg.classList.add("opacity-0");
+                await sleep(300); // Wait for transition
+
+                if (idx === 4) {
+                    idx = 0;
+                } else {
+                    idx++;
+                }
+                projImg.src = projImgs[idx];
+                projLink.href = projLinks[idx];
+                if (imgTitle) {
+                    imgTitle.innerHTML = "";
+                }
+
+                // Fade in
+                projImg.classList.remove("opacity-0");
+
+                await typeText(projTitles[idx], imgTitle);
+                isAnimating = false;
+                if (rightBtn) {
+                    rightBtn.style.color = "white";
+                }
+                if (leftBtn) {
+                    leftBtn.style.color = "white";
+                }
+            });
+
+            async function typeText(text: string, element: HTMLElement | null) {
+                const typer = text.split("");
+                for (let item of typer) {
+                    await sleep(50);
+                    element?.append(item);
+                }
+            }
+
+            linkedinBtn?.addEventListener("click", async () => {
+                if (isAnimating) {
+                    return;
+                }
+                isAnimating = true;
+                if (linkedinPopupText) {
+                    linkedinPopupText.innerHTML = "";
+                }
+                for (let i of "PRONTO".split("")) {
+                    linkedinPopupText?.append(i);
+                    await sleep(250);
+                }
+                isAnimating = false;
+            });
+        </script>
+        <ESFooter />
+    </body>
+</html>

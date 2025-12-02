@@ -1,0 +1,77 @@
+---
+interface Props {
+    title?: string;
+}
+
+const { title = "Portafolio Gaby" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <meta name="generator" content={Astro.generator} />
+        <title>{title}</title>
+    </head>
+    <body class="bg-slate-900 text-slate-100 antialiased overflow-x-hidden">
+        <div class="max-w-3xl mx-auto px-6 py-12">
+            <header class="mb-12 flex justify-between items-center">
+                <a
+                    href="/es"
+                    class="text-xl font-bold hover:text-indigo-400 transition-colors"
+                    >{title}</a
+                >
+                <a href="/">
+                    <button id="language">
+                        <img
+                            src="/UK.webp"
+                            alt="English"
+                            class="w-12 h-12 cursor-pointer hover:opacity-75 transition-opacity object-cover rounded-full"
+                            id="languageImg"
+                        />
+                    </button>
+                </a>
+                <a href="../../public/CVtggh.docx" download="CVtggh.docx">
+                    <h1
+                        class="text-slate-400 cursor-pointer hover:text-white transition-colors font-bold"
+                    >
+                        Descargar CV
+                    </h1>
+                </a>
+                <nav class="space-x-4 text-sm font-medium text-slate-400">
+                    <a href="#skills" class="hover:text-white transition-colors"
+                        >Habilidades</a
+                    >
+                    <a
+                        href="#projects"
+                        class="hover:text-white transition-colors">Proyectos</a
+                    >
+                    <a
+                        href="#preferred"
+                        class="hover:text-white transition-colors"
+                        >Tecnologías</a
+                    >
+                    <a
+                        href="#contact"
+                        class="hover:text-white transition-colors">Contacto</a
+                    >
+                </nav>
+            </header>
+        </div>
+    </body>
+    <style is:global>
+        header {
+            font-family:
+                system-ui,
+                -apple-system,
+                sans-serif;
+        }
+        @media (max-width: 768px) {
+            header {
+                display: none;
+            }
+        }
+    </style>
+</html>

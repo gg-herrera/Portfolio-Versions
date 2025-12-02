@@ -437,6 +437,34 @@ const projCards = [
             .card__content {
                 padding: 1em;
             }
+            @media (max-width: 768px) {
+                h1 {
+                    font-size: 2rem;
+                }
+                #skills {
+                    left: 0;
+                    width: 100%;
+                }
+                #skills .bar {
+                    width: 100vw !important;
+                    display: flex;
+                }
+                #skills .bar > div {
+                    width: 100vw !important;
+                }
+                #skills .bar h1 {
+                    position: absolute;
+                    right: 10px;
+                    font-size: 1rem;
+                }
+                #contact {
+                    margin-top: 50vh;
+                }
+                #title {
+                    font-size: 3rem;
+                    text-align: center;
+                }
+            }
         </style>
         <script>
             const projImgs = [

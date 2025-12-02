@@ -20,10 +20,10 @@ const { title = "Portafolio Gaby" } = Astro.props;
             <header class="mb-12 flex justify-between items-center">
                 <a
                     href="/es"
-                    class="text-xl font-bold hover:text-indigo-400 transition-colors"
+                    class="headerPC text-xl font-bold hover:text-indigo-400 transition-colors"
                     >{title}</a
                 >
-                <a href="/">
+                <a href="/" id="languageHref">
                     <button id="language">
                         <img
                             src="/UK.webp"
@@ -35,12 +35,14 @@ const { title = "Portafolio Gaby" } = Astro.props;
                 </a>
                 <a href="../../public/CVtggh.docx" download="CVtggh.docx">
                     <h1
-                        class="text-slate-400 cursor-pointer hover:text-white transition-colors font-bold"
+                        class="headerPC text-slate-400 cursor-pointer hover:text-white transition-colors font-bold"
                     >
                         Descargar CV
                     </h1>
                 </a>
-                <nav class="space-x-4 text-sm font-medium text-slate-400">
+                <nav
+                    class="headerPC space-x-4 text-sm font-medium text-slate-400"
+                >
                     <a href="#skills" class="hover:text-white transition-colors"
                         >Habilidades</a
                     >
@@ -69,7 +71,14 @@ const { title = "Portafolio Gaby" } = Astro.props;
                 sans-serif;
         }
         @media (max-width: 768px) {
-            header {
+            #languageHref,
+            #language {
+                display: block;
+                margin: auto;
+                width: 3rem;
+                height: 3rem;
+            }
+            .headerPC {
                 display: none;
             }
         }
